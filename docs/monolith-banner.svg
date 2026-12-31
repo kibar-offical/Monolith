@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="108" viewBox="0 0 520 108" role="img" aria-label="MONOLITH">
+  <rect width="520" height="108" fill="#0A0A0A"/>
+  <!-- Exact Monolith launcher icon geometry (unchanged) -->
+  <rect x="24" y="20" width="60" height="68" fill="#F7F7F5"/>
+  <path d="M34,30h10v48h-10zM64,30h10v48h-10zM49,30h10v22l-5,6l-5,-6z" fill="#0A0A0A"/>
+  <path d="M49,64h10v14h-10z" fill="#0A0A0A"/>
+  <!-- Wordmark paired with the slab -->
+  <rect x="106" y="22" width="2" height="64" fill="#3A3A3D"/>
+  <text x="130" y="61" fill="#F7F7F5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="8">MONOLITH</text>
+  <text x="132" y="83" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.4">GITHUB → CLOUD APK COMPANION</text>
+</svg>
