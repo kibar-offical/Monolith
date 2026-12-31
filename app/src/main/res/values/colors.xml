@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mono_black">#141416</color>
+    <color name="mono_ink">#1F1F23</color>
+    <color name="mono_white">#F4F4F5</color>
+    <color name="mono_pure_white">#FFFFFF</color>
+    <color name="mono_gray_mid">#63636B</color>
+    <color name="mono_hairline">#E0E0E5</color>
+</resources>
