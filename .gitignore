@@ -1,0 +1,13 @@
+# Imza ve hassas dosyalar (repoya yuklenmez)
+*.jks
+*.keystore
+local.properties
+*.env
+
+# Gradle / Android build ciktilari
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+.DS_Store
